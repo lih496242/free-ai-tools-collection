@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local `wrangler dev`. Never commit real keys.
+GROQ_API_KEY=
+OPENROUTER_API_KEY=
+GEMINI_API_KEY=
+# Optional: require callers to send Authorization: Bearer <this>
+GATEWAY_API_KEY=
+RATE_LIMIT_PER_MINUTE=60
