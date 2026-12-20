@@ -1,3 +1,11 @@
+# 🎮 在线演示：点开就能玩
+
+**👉 https://tech-demos-17b.pages.dev**
+
+四个真工具的浏览器演示，纯前端计算、不收集输入：密钥扫描（粘代码当场高亮疑似Key）、Clash转Surge（粘YAML直接转换，VLESS明确报错）、AI网关故障转移模拟、Telegram机器人下单流程点着走完。演示站源码与下面各工具代码都在本仓库。
+
+---
+
 # free-ai-gateway：OpenAI 兼容的免费 AI API 网关
 
 一个接口，背后接 Groq、OpenRouter、Gemini 三家免费层 API。任何一家被限流（429）、挂了（5xx）或超时，自动切下一家，调用方只看到一个稳定的 OpenAI 格式端点。纯 JS、零依赖，跑在 Cloudflare Workers 上；也可以直接读源码改到自己的运行时。
