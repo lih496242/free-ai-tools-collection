@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Real configs contain credentials -- never commit them.
+*.conf
+!examples/surge-sample.conf

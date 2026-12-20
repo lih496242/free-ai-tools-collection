@@ -1,0 +1,56 @@
+# Fictional sample input. Every server, password and UUID below is made up.
+proxies:
+  - name: "剩余流量 100 GB"
+    type: trojan
+    server: info.example.com
+    port: 443
+    password: "not-a-real-node"
+  - name: "Example Trojan"
+    type: trojan
+    server: trojan.example.com
+    port: 443
+    password: "example-trojan-password"
+    sni: trojan.example.com
+    udp: true
+  - name: "Example Shadowsocks"
+    type: ss
+    server: ss.example.com
+    port: 8388
+    cipher: aes-256-gcm
+    password: "example-ss-password"
+    udp: true
+  - name: "Example AnyTLS"
+    type: anytls
+    server: anytls.example.com
+    port: 443
+    password: "example-anytls-password"
+    sni: anytls.example.com
+  - name: "Example VMess WS"
+    type: vmess
+    server: vmess.example.com
+    port: 443
+    uuid: 00000000-1111-2222-3333-444444444444
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: vmess.example.com
+    network: ws
+    ws-opts:
+      path: /example-ws-path
+      headers:
+        Host: vmess.example.com
+  - name: "Example Hysteria2"
+    type: hysteria2
+    server: hy2.example.com
+    port: 443
+    password: "example-hy2-password"
+    sni: hy2.example.com
+    down: "200 Mbps"
+  - name: "Example VLESS (skipped)"
+    type: vless
+    server: vless.example.com
+    port: 443
+    uuid: 00000000-1111-2222-3333-555555555555
+    tls: true
+    servername: vless.example.com
+    network: tcp
