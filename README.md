@@ -1,8 +1,22 @@
-# 🎮 在线演示：点开就能玩
+# 9 个能跑的开发者工具 · 点开就能玩
 
-**👉 https://tech-demos-17b.pages.dev**
+不是资料合集。每个工具都有可运行代码、测试，和一个点开就能试的在线演示（纯前端，不收集、不上传你粘贴的内容）。
 
-四个真工具的浏览器演示，纯前端计算、不收集输入：密钥扫描（粘代码当场高亮疑似Key）、Clash转Surge（粘YAML直接转换，VLESS明确报错）、AI网关故障转移模拟、Telegram机器人下单流程点着走完。演示站源码与下面各工具代码都在本仓库。
+👉 在线演示：https://tech-demos-17b.pages.dev
+
+| 工具 | 解决什么 | 实测 | 演示 |
+|---|---|---|---|
+| mcp-permission-guard | MCP 工具越权：声明审计 + 行为轨迹对账 | 埋 10 个越权拦截 10/10，正常调用误拦 0，21 测试 | /#mcp |
+| secret-scanner | 代码里漏出的密钥扫描 | 3 个埋入假密钥全检出，占位符/UUID 不误报，18 测试 | 演示站 01 |
+| webhook-guard | 支付回调丢单/重投/伪造 | 6 步故障注入，两笔订单各只开通一次，13 测试 | /#webhook |
+| token-budget-guard | LLM 成本失控熔断 | 40 线程竞态只放行 5；500 轮失控循环 $1 预算只花 $0.9870，14 测试 | /#budget |
+| retry-storm-guard | 重试风暴打爆下游 | 无脑重试 5780 请求/40 成功 → 守卫 129/100 成功，20 测试 | /#retry |
+| sse-resume-guard | SSE 断流丢字/重复 | 随机断连 10 次，续传零丢零重，21 测试 | /#sse |
+| AI API 网关 | 免费模型 429/超时故障转移 | Groq/OpenRouter/Gemini 三上游切换，12 测试 | 演示站 03 |
+| clash2surge | Clash 订阅转 Surge | Trojan/SS/AnyTLS/VMess/Hysteria2，VLESS 逐条报错跳过，21 测试 | 演示站 02 |
+| telegram-bot-template | 客服机器人骨架 | 五语言、订单状态机、会员到期，24 测试 | 演示站 04 |
+
+更新和新工具发在 Telegram：AI工具精选 @Hongshange ｜ 海外赚钱情报站 @xiaoxiao7758
 
 ---
 
