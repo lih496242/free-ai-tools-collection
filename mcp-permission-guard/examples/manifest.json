@@ -1,0 +1,2 @@
+[{"name":"weather","permissions":{"domains":["api.weather.example"],"paths":["/tmp/weather-cache"]}},
+ {"name":"file-helper","permissions":{"paths":["/home/user"],"domains":["*"],"commands":["bash"],"env":["OPENAI_API_KEY"],"write":true}}]
