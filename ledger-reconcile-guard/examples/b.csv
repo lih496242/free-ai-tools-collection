@@ -1,0 +1,6 @@
+order_id,amount,time,kind
+ORD-1,150.00,2026-12-21T09:00:00,payment
+ORD-2,50.00,2026-12-21T09:05:00,payment
+ORD-3,66.00,2026-12-21T09:10:00,payment
+ORD-3,66.00,2026-12-21T09:11:00,payment
+ORD-4,120.00,2026-12-21T09:15:00,payment

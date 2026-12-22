@@ -1,0 +1,6 @@
+{"order_id": "A-0", "amount": 100.0, "status": "paid", "customer": {"name": "C0", "vip": true}, "items": [{"sku": "X1", "qty": 1}]}
+{"order_id": "A-1", "amount": "101.0", "status": "pending", "customer": {"name": "C1", "vip": false}, "items": [{"sku": "X1", "qty": 1}]}
+{"order_id": "A-2", "amount": 102.0, "status": "paid", "customer": {"name": "C2", "vip": true}, "items": [{"sku": "X1", "qty": 1}]}
+{"order_id": "A-3", "amount": 103.0, "status": "PAID_OK", "customer": {"name": "C3", "vip": false}, "items": [{"sku": "X1", "qty": 1}]}
+{"order_id": "A-4", "amount": 104.0, "status": "paid", "items": [{"sku": "X1", "qty": 1}]}
+{"order_id": "A-5", "amount": 105.0, "status": "pending", "customer": {"name": "C5", "vip": false}, "items": [{"sku": "X1", "qty": 1}]}
