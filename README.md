@@ -1,6 +1,6 @@
-# 19 个能跑的开发者工具 · 点开就能玩
+# 22 个能跑的开发者工具 · 点开就能玩
 
-不是资料合集。每个工具都有可运行代码、测试（合计 327 个，全过）；演示站点开就能试（纯前端，不收集、不上传你粘贴的内容）。
+不是资料合集。每个工具都有可运行代码、测试（合计 371 个，全过）；演示站点开就能试（纯前端，不收集、不上传你粘贴的内容）。
 
 👉 在线演示：https://tech-demos-17b.pages.dev
 
@@ -10,7 +10,7 @@
 | secret-scanner | 代码里漏出的密钥扫描 | 埋入假密钥全检出，占位符/UUID 不误报，18 测试 | 演示站 01 |
 | webhook-guard | 支付回调丢单/重投/伪造 | 故障注入下两笔订单各只开通一次，13 测试 | /#webhook |
 | queue-idempotency-guard | 队列重复消费、重复扣款 | 12 组坏投递全只落账应落笔数，8 组干净误拦 0，14 测试 | 演示站 18 |
-| long-task-cancel-guard | 长任务点了停止还在扣额度/写库 | 12 组坏取消写库/扣费全 0，8 组干净误杀 0，15 测试 | 演示待上 |
+| long-task-cancel-guard | 长任务点了停止还在扣额度/写库 | 12 组坏取消写库/扣费全 0，8 组干净误杀 0，15 测试 | /#cancel |
 | ledger-reconcile-guard | 订单对账：漏单/重单/金额差/退款冲正 | 埋 20 处差异检出 20/20，误报 0，21 测试 | /#ledger |
 | jwt-rotation-guard | JWT 密钥轮换把有效令牌误杀 | 12 组坏轮换检出 12/12，8 组干净误拦 0，13 测试 | /#jwt |
 | openapi-breaking-guard | OpenAPI 破坏性变更上线才发现 | 埋 12 处破坏检出 12/12，8 组干净误拦 0，12 测试 | /#openapi |
@@ -25,6 +25,10 @@
 | AI API 网关 | 免费模型 429/超时故障转移 | Groq/OpenRouter/Gemini 三上游切换，12 测试 | 演示站 03 |
 | clash2surge | Clash 订阅转 Surge | Trojan/SS/AnyTLS/VMess/Hysteria2，VLESS 逐条报错跳过，21 测试 | 演示站 02 |
 | telegram-bot-template | 客服机器人骨架 | 五语言、订单状态机、会员到期，24 测试 | 演示站 04 |
+
+| migration-rollback-guard | 数据库迁移回滚残留、旧代码读不了 | 4 故障点注入，守卫残留 0、旧代码读 250 行，15 测试 | /#rollback |
+| context-compression-guard | 上下文压缩丢禁区/标识 | 20 事实 6 轮守卫禁区丢 0，15 测试 | /#context |
+| revocation-delay-guard | 人离职了旧 Key 还能跑 | 撤销后 20 次尝试守卫放行 0/20，14 测试 | /#revoke |
 
 更新和新工具发在 Telegram：AI工具精选 @Hongshange ｜ 海外赚钱情报站 @xiaoxiao7758
 
