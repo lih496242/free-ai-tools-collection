@@ -1,0 +1,141 @@
+{
+ "protocolVersion": "1.0",
+ "surfaceId": "quote-card",
+ "catalog": {
+  "components": [
+   "Badge",
+   "Button",
+   "Card",
+   "Checkbox",
+   "Divider",
+   "Select",
+   "Slider",
+   "Text"
+  ]
+ },
+ "dataModel": {
+  "service": "bot",
+  "months": 3,
+  "extras": [
+   "payments",
+   "multilingual"
+  ],
+  "complexity": 1,
+  "estimate": 298,
+  "currency": "USDT",
+  "isFinalPrice": false
+ },
+ "components": [
+  {
+   "id": "root",
+   "type": "Card",
+   "props": {
+    "title": "服务报价卡"
+   }
+  },
+  {
+   "id": "svc",
+   "type": "Select",
+   "props": {
+    "label": "服务类型",
+    "value": "bot",
+    "options": [
+     "vip",
+     "bot",
+     "channel",
+     "miniapp",
+     "full"
+    ]
+   }
+  },
+  {
+   "id": "budget",
+   "type": "Slider",
+   "props": {
+    "label": "预算 (USDT)",
+    "min": 50,
+    "max": 2000,
+    "step": 10
+   }
+  },
+  {
+   "id": "months",
+   "type": "Select",
+   "props": {
+    "label": "周期/维护（月）",
+    "value": 3,
+    "options": [
+     0,
+     1,
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "id": "extras",
+   "type": "Checkbox",
+   "props": {
+    "label": "附加功能",
+    "value": [
+     "payments",
+     "multilingual"
+    ],
+    "options": [
+     "payments",
+     "membership",
+     "multilingual",
+     "admin"
+    ]
+   }
+  },
+  {
+   "id": "sep",
+   "type": "Divider",
+   "props": {}
+  },
+  {
+   "id": "total",
+   "type": "Text",
+   "props": {
+    "text": "估算 298 USDT（非最终成交价）"
+   }
+  },
+  {
+   "id": "safe",
+   "type": "Badge",
+   "props": {
+    "text": "声明式 JSON · 无可执行代码 · 白名单通过"
+   }
+  },
+  {
+   "id": "cta",
+   "type": "Button",
+   "props": {
+    "label": "到客服机器人确认",
+    "action": {
+     "type": "callAgentFunction",
+     "name": "openBot",
+     "args": {
+      "url": "https://t.me/xiaoxiao_service_bot"
+     }
+    }
+   }
+  }
+ ],
+ "actions": [
+  {
+   "type": "callAgentFunction",
+   "name": "recalculateQuote",
+   "args": {
+    "service": "bot",
+    "months": 3,
+    "extras": [
+     "payments",
+     "multilingual"
+    ],
+    "complexity": 1
+   }
+  }
+ ]
+}
