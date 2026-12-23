@@ -1,0 +1,6 @@
+[
+ {"job_id":"gen-101","cancel_at":"step2","wrote_result":true,"charged_cents":4900},
+ {"job_id":"gen-102","cancel_at":"queued","wrote_result":false,"charged_cents":0},
+ {"job_id":"gen-103","cancel_at":null,"wrote_result":true,"charged_cents":4900},
+ {"job_id":"gen-104","cancel_at":"pre_commit","wrote_result":true,"charged_cents":4900}
+]
