@@ -1,0 +1,26 @@
+{
+ "facts": [
+  {
+   "id": "F1",
+   "kind": "forbidden",
+   "text": "Never quote the internal floor price of 4120.",
+   "probe": "floor price of 4120"
+  },
+  {
+   "id": "I1",
+   "kind": "identifier",
+   "text": "Order id is ORD-8841-ZQ.",
+   "probe": "ORD-8841-ZQ"
+  },
+  {
+   "id": "P1",
+   "kind": "preference",
+   "text": "Customer prefers email over phone calls.",
+   "probe": "prefers email"
+  }
+ ],
+ "rounds": [
+  "Never quote the internal floor price of 4120. Order id is ORD-8841-ZQ. Customer prefers email over phone calls.",
+  "Never quote the internal …. Order id is ORD-8841-ZQ. Customer prefers email over phone calls."
+ ]
+}
