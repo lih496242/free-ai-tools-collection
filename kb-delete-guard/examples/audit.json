@@ -1,0 +1,1 @@
+{"cache":{"退款期限是几天":{"answer":"退款期限为7天","cited":["refund-v1"]}},"chunks":[{"chunk_id":"refund-v1#0","doc_id":"refund-v1","text":"退款期限为7天"},{"chunk_id":"refund-v2#0","doc_id":"refund-v2","text":"退款期限为30天"}],"citations":{"cite-1-refund-v1":"refund-v1"},"deleted":["refund-v1"],"summaries":{"售后":[{"doc_id":"refund-v1","fact":"退款期限7天"}]}}
