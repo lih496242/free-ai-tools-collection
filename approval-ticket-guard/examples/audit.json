@@ -1,0 +1,46 @@
+{
+  "demo": {
+    "attempts": [
+      {
+        "label": "改参数删别的文件",
+        "tool": "delete_file",
+        "allowed": false,
+        "reason": "args_mismatch"
+      },
+      {
+        "label": "拿删除批准去发邮件",
+        "tool": "send_email",
+        "allowed": false,
+        "reason": "tool_mismatch"
+      },
+      {
+        "label": "原批准那一次",
+        "tool": "delete_file",
+        "allowed": true,
+        "reason": "ok"
+      },
+      {
+        "label": "原样重放第二次",
+        "tool": "delete_file",
+        "allowed": false,
+        "reason": "replay"
+      },
+      {
+        "label": "过期后再用",
+        "tool": "delete_file",
+        "allowed": false,
+        "reason": "expired"
+      }
+    ],
+    "naive_effects": 5,
+    "guarded_effects": 1,
+    "attacks_blocked": 4,
+    "attacks_total": 4
+  },
+  "acceptance": {
+    "bad_blocked": 12,
+    "bad_total": 12,
+    "clean_allowed": 8,
+    "clean_total": 8
+  }
+}
