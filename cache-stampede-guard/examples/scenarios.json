@@ -1,0 +1,1 @@
+{"headline":{"capacity":20,"deadline_ms":1000,"guarded":{"origin_fetches":1,"succeeded":200,"timed_out":0},"latency_ms":300,"naive":{"origin_fetches":200,"succeeded":60,"timed_out":140},"requests":200},"note":"Run: python3 stampede_guard.py --requests 200 --latency-ms 300 --capacity 20 --deadline-ms 1000"}

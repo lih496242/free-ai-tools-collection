@@ -1,0 +1,23 @@
+{
+ "schema_sha256": "84b7ca2f005469673a57db181f197e5ef7f5e51de80d960e573dc874fb89d87f",
+ "tables": {
+  "orders": {
+   "rows": 200,
+   "sha256": "dac76b52147fe5ab3af6d13c64fb27850d75b1d049d620f9fb1d89dc2fe615a7"
+  },
+  "users": {
+   "rows": 50,
+   "sha256": "045c1c661627160ca20dd650ca708927500519c0f8d4867fe85e27716e33cc08"
+  }
+ },
+ "key_queries": {
+  "paid_order_total_cents": {
+   "sql": "SELECT COALESCE(SUM(amount_cents),0) FROM orders WHERE status='paid'",
+   "value": 511679
+  },
+  "active_users": {
+   "sql": "SELECT COUNT(*) FROM users WHERE active=1",
+   "value": 40
+  }
+ }
+}

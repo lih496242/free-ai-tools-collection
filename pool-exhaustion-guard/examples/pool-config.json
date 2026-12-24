@@ -1,0 +1,1 @@
+{"acquire_timeout_ms":200,"per_tenant_cap":7,"pool_size":10,"request_deadline_ms":1000,"tenants":4}
