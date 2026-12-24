@@ -1,0 +1,85 @@
+{
+  "frontends": {
+    "fe_old": {
+      "sends": {
+        "sku": "string",
+        "qty": "int"
+      },
+      "needs": {
+        "order_id": "string",
+        "total_cents": "int"
+      },
+      "expects_enum": {
+        "status": [
+          "paid",
+          "pending",
+          "refunded"
+        ]
+      }
+    },
+    "fe_new": {
+      "sends": {
+        "sku": "string",
+        "qty": "int",
+        "currency": "string"
+      },
+      "needs": {
+        "order_id": "string",
+        "amount_cents": "int"
+      },
+      "expects_enum": {
+        "status": [
+          "paid",
+          "pending",
+          "refunded"
+        ]
+      }
+    }
+  },
+  "backends": {
+    "be_old": {
+      "accepts": {
+        "sku": "string",
+        "qty": "int"
+      },
+      "required": [
+        "sku",
+        "qty"
+      ],
+      "returns": {
+        "order_id": "string",
+        "total_cents": "int"
+      },
+      "enums": {
+        "status": [
+          "paid",
+          "pending",
+          "refunded"
+        ]
+      }
+    },
+    "be_new": {
+      "accepts": {
+        "sku": "string",
+        "qty": "int",
+        "currency": "string"
+      },
+      "required": [
+        "sku",
+        "qty",
+        "currency"
+      ],
+      "returns": {
+        "order_id": "string",
+        "amount_cents": "int"
+      },
+      "enums": {
+        "status": [
+          "paid",
+          "pending",
+          "refunded"
+        ]
+      }
+    }
+  }
+}
