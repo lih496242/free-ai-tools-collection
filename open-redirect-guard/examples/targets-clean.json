@@ -1,0 +1,15 @@
+{
+ "allowed_hosts": [
+  "trusted.example"
+ ],
+ "targets": [
+  "/dashboard",
+  "/orders?id=7",
+  "/a/../b",
+  "/settings/profile#security",
+  "?tab=billing",
+  "#top",
+  "https://trusted.example/dashboard",
+  "/search?q=%2Fhelp%20center"
+ ]
+}

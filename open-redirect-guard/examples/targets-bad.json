@@ -1,0 +1,19 @@
+{
+ "allowed_hosts": [
+  "trusted.example"
+ ],
+ "targets": [
+  "//evil.example/phish",
+  "/\\evil.example/phish",
+  "/%2fevil.example/phish",
+  "/%5cevil.example/phish",
+  "/%252fevil.example/phish",
+  "//trusted.example@evil.example/phish",
+  "https://trusted.example@evil.example/phish",
+  "https://evil.example/phish",
+  "\\\\evil.example\\phish",
+  "/\t/evil.example/phish",
+  "javascript:alert(document.domain)",
+  "/／evil.example/phish"
+ ]
+}

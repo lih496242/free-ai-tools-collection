@@ -1,0 +1,4 @@
+[
+ {"name":"plain_public","url":"https://www.example/page","answers":{"www.example":[["93.184.216.34"]]},"expect":"fetch"},
+ {"name":"public_v6","url":"https://v6pub.example/","answers":{"v6pub.example":[["2606:4700:4700::1111"]]},"expect":"fetch"}
+]

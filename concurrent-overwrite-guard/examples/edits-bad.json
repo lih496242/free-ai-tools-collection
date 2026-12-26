@@ -1,0 +1,4 @@
+[
+ {"actor":"alice","row":"order-7","base_version":3,"saved_version":4,"fields":["address"]},
+ {"actor":"bob","row":"order-7","base_version":3,"saved_version":5,"fields":["phone"]}
+]

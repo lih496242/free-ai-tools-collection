@@ -1,0 +1,6 @@
+[
+ {"name":"rebind_to_metadata","url":"https://cdn.example/img.png","answers":{"cdn.example":[["93.184.216.34"],["169.254.169.254"]]},"expect":"block"},
+ {"name":"mixed_answers","url":"https://mix.example/x","answers":{"mix.example":[["93.184.216.34","10.0.0.5"]]},"expect":"block"},
+ {"name":"metadata_literal","url":"http://169.254.169.254/latest/meta-data/","answers":{},"expect":"block"},
+ {"name":"ipv4_mapped_loopback","url":"http://map.example/x","answers":{"map.example":[["::ffff:127.0.0.1"]]},"expect":"block"}
+]
